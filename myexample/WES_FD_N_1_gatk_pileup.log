@@ -1,0 +1,48 @@
+Using GATK jar /home/data/t230433/miniconda3/envs/rna/share/gatk4-4.5.0.0-0/gatk-package-4.5.0.0-local.jar
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -Xmx20g -jar /home/data/t230433/miniconda3/envs/rna/share/gatk4-4.5.0.0-0/gatk-package-4.5.0.0-local.jar Pileup -R /home/data/t230433/db/ref/ucsc-human-hg38/hg38.fa -I WES_FD_N_1.bsqr.bam -L /home/data/t230433/biosoft/Conpair/data/markers/GRCh38.autosomes.phase3_shapeit2_mvncall_integrated.20130502.SNV.genotype.sselect_v4_MAF_0.4_LD_0.8.liftover.bed -O WES_FD_N_1_pileup -verbose -RF NotDuplicateReadFilter -RF CigarContainsNoNOperator -RF MatchingBasesAndQualsReadFilter
+16:31:57.851 WARN  GATKReadFilterPluginDescriptor - Redundant enabled filter (NotDuplicateReadFilter) is enabled for this tool by default
+16:31:57.894 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/home/data/t230433/miniconda3/envs/rna/share/gatk4-4.5.0.0-0/gatk-package-4.5.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+16:31:58.009 INFO  Pileup - ------------------------------------------------------------
+16:31:58.012 INFO  Pileup - The Genome Analysis Toolkit (GATK) v4.5.0.0
+16:31:58.012 INFO  Pileup - For support and documentation go to https://software.broadinstitute.org/gatk/
+16:31:58.012 INFO  Pileup - Executing as t230433@stark11-server on Linux v5.15.0-88-generic amd64
+16:31:58.012 INFO  Pileup - Java runtime: OpenJDK 64-Bit Server VM v17.0.8-internal+0-adhoc..src
+16:31:58.012 INFO  Pileup - Start Date/Time: November 8, 2024 at 4:31:57 PM CST
+16:31:58.012 INFO  Pileup - ------------------------------------------------------------
+16:31:58.012 INFO  Pileup - ------------------------------------------------------------
+16:31:58.013 INFO  Pileup - HTSJDK Version: 4.1.0
+16:31:58.013 INFO  Pileup - Picard Version: 3.1.1
+16:31:58.013 INFO  Pileup - Built for Spark Version: 3.5.0
+16:31:58.013 INFO  Pileup - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+16:31:58.013 INFO  Pileup - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+16:31:58.013 INFO  Pileup - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+16:31:58.014 INFO  Pileup - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+16:31:58.014 INFO  Pileup - Deflater: IntelDeflater
+16:31:58.014 INFO  Pileup - Inflater: IntelInflater
+16:31:58.014 INFO  Pileup - GCS max retries/reopens: 20
+16:31:58.014 INFO  Pileup - Requester pays: disabled
+16:31:58.014 INFO  Pileup - Initializing engine
+16:31:58.196 INFO  FeatureManager - Using codec BEDCodec to read file file:///home/data/t230433/biosoft/Conpair/data/markers/GRCh38.autosomes.phase3_shapeit2_mvncall_integrated.20130502.SNV.genotype.sselect_v4_MAF_0.4_LD_0.8.liftover.bed
+16:31:58.242 INFO  IntervalArgumentCollection - Processing 7353 bp from intervals
+16:31:58.252 INFO  Pileup - Done initializing engine
+16:31:58.252 INFO  ProgressMeter - Starting traversal
+16:31:58.253 INFO  ProgressMeter -        Current Locus  Elapsed Minutes        Loci Processed      Loci/Minute
+16:32:09.596 INFO  ProgressMeter -        chr2:60387437              0.2                  4000          21167.8
+16:32:17.806 INFO  Pileup - 0 read(s) filtered by: WellformedReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+71 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+0 read(s) filtered by: CigarContainsNoNOperator 
+0 read(s) filtered by: MatchingBasesAndQualsReadFilter 
+71 total reads filtered out of 368166 reads processed
+16:32:17.807 INFO  ProgressMeter -        chr9:19395652              0.3                  7258          22271.8
+16:32:17.807 INFO  ProgressMeter - Traversal complete. Processed 7258 total loci in 0.3 minutes.
+16:32:17.807 INFO  Pileup - Shutting down engine
+[November 8, 2024 at 4:32:17 PM CST] org.broadinstitute.hellbender.tools.walkers.qc.Pileup done. Elapsed time: 0.33 minutes.
+Runtime.totalMemory()=1476395008
+
+***********************************************************************
+Command: /home/data/t230433/miniconda3/envs/rna/bin/gatk --java-options '-Xmx20g '  Pileup -R /home/data/t230433/db/ref/ucsc-human-hg38/hg38.fa -I WES_FD_N_1.bsqr.bam -L /home/data/t230433/biosoft/Conpair/data/markers/GRCh38.autosomes.phase3_shapeit2_mvncall_integrated.20130502.SNV.genotype.sselect_v4_MAF_0.4_LD_0.8.liftover.bed -O WES_FD_N_1_pileup -verbose -RF NotDuplicateReadFilter -RF CigarContainsNoNOperator -RF MatchingBasesAndQualsReadFilter
+***********************************************************************

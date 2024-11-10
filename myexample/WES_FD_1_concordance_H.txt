@@ -1,0 +1,4 @@
+Concordance: 96.33%
+Based on 3431/7353 markers (coverage per marker threshold : 10 reads)
+Minimum mappinq quality: 10
+Minimum base quality: 20
