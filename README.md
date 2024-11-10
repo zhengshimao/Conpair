@@ -130,7 +130,7 @@ For discordant samples concordance level should be close to 40%.
 
 You can observe slighly lower concordance (80-99%) in presence of contamination and/or copy number changes (if the -H option wasn't used) in at least one of the samples.   
 
-在存在污染和/或拷贝数变化（如果未使用 -H 选项）的情况下，您可以在至少一个样品中观察到略低的一致性 （**80-99%**）。
+在**存在污染和/或拷贝数变化**（如果`未使用 -H `选项）的情况下，您可以在至少一个样品中观察到略低的一致性 （**80-99%**）。
 **Contamination**(污染)
 
 Even a very low contamination level (such as 0.5%) in the tumor sample will have a severe effect on calling somatic mutations, resulting in decreased specificity. Cross-individual contamination in the normal sample usually has a milder effect on somatic calling.
