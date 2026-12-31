@@ -1,4 +1,4 @@
-#!/usr/bin/env python2.7
+#!/usr/bin/env python
 # -*- coding: UTF-8 -*-
 # Function:
 # 过滤run_gatk_pileup_for_sample.py结果，作为verify_concordance.py的输入
